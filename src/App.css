@@ -1,0 +1,126 @@
+/* 🌐 Global Styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* 🔐 Login Page */
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  background: #ffffff;
+  padding: 30px;
+  width: 320px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-box h2 {
+  margin-bottom: 15px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 10px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.login-box button:hover {
+  background: #555;
+}
+
+/* 📊 Layout (Sidebar + Content) */
+.layout {
+  display: flex;
+  height: 100vh;
+}
+
+/* 📌 Sidebar */
+.sidebar {
+  width: 220px;
+  background: #eaeaea;
+  padding: 20px;
+}
+
+.sidebar h3 {
+  margin-top: 0;
+}
+
+.sidebar p {
+  margin: 5px 0;
+}
+
+.sidebar hr {
+  margin: 10px 0;
+}
+
+.sidebar a {
+  display: block;
+  margin: 8px 0;
+  text-decoration: none;
+  color: black;
+}
+
+.sidebar a:hover {
+  color: blue;
+}
+
+.sidebar button {
+  margin-top: 10px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+/* 📄 Main Content */
+.content {
+  flex: 1;
+  padding: 20px;
+  background: #ffffff;
+}
+
+/* 📊 Analytics Page */
+.analytics h1 {
+  margin-top: 0;
+}
+
+.analytics ul {
+  margin-top: 10px;
+}
+
+/* ✍️ Compose Page */
+.compose input {
+  width: 300px;
+  padding: 8px;
+  margin: 10px 0;
+}
+
+.compose textarea {
+  width: 100%;
+  max-width: 500px;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.compose button {
+  padding: 8px 16px;
+  cursor: pointer;
+}
